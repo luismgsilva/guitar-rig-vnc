@@ -18,9 +18,6 @@ Xtigervnc :$DISPLAY_NUM \
 # Give X time to come up.
 sleep 2
 
-# Start a lightweight window manager.
-fluxbox &
-
 # Start noVNC.
 websockify --web /usr/share/novnc $WEB_PORT localhost:$VNC_PORT &
 
